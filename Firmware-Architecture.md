@@ -11,6 +11,7 @@ Modules try to find all available drivers to fulfill their purpose, then select 
 
 Modules can also interface with external library. E.g. Crypto Module.
 
-![firmware-orecart drawio](https://github.com/OreCart/OreCart-Hardware/assets/59543436/472698d0-8306-4ab3-8f15-8fd52e4ef2de)
+![firmware-orecart drawio (1)](https://github.com/OreCart/OreCart-Hardware/assets/59543436/f4fc6627-2398-4a1c-aa2b-7c92e8f2fdaa)
+
 
 
